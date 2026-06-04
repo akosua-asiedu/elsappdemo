@@ -2,6 +2,7 @@ import os
 from flask import Flask, send_from_directory
 
 application = Flask(__name__)
+app = application
 
 @application.route('/')
 def home():
